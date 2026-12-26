@@ -1,0 +1,31 @@
+Applicable original ROM:
+	Bokura no Taiyou - Taiyou Action RPG (Japan).gba
+
+Original ROM MD5:
+	9f1c1202ed1d856c5836cee6818a171e
+
+Patch MD5:
+	boktai1_trcn.ips	864f2471c8f7d2c909252f26bbc21c4c
+	boktai1_trcn.bps	6341903ee0a46d98c38bbf35389235fc
+	boktai1_trcn_swapkey.ips	937c890eea0e223839638ddeb0bc0fde
+	boktai1_trcn_swapkey.bps	556044a1d32f5e09e87faffd024c215b
+	boktai1_trcn_solarpatch.ips	35661cb4e1d89475140cb9642084fe97
+	boktai1_trcn_solarpatch.bps	aa9b5916c1088dc512256c211567fe15
+	boktai1_trcn_solarpatch_swapkey.ips	26dcf0a5871e22b9ce6c2eeebdeef8e6
+	boktai1_trcn_solarpatch_swapkey.bps	5a5fded1b8a18205aea17906de9948da
+
+----------------------------------------------------------------
+
+Applicable original ROM:
+	Bokura no Taiyou (trCN) [h].gba
+
+Original ROM MD5:
+	a7f02e352087fce60402d1e71856b0e3
+
+Patch MD5:
+	boktai1c_keyrestore.ips	3f6f1904ed875c8ec9c39c183b6fd834
+	boktai1c_keyrestore.bps	4cffb9e90c5dcd6cb0fd44fbbfaeed81
+	boktai1c_origsolar.ips	0b3942833eebca99ce209242a7066e30
+	boktai1c_origsolar.bps	7b239968fee97dd29c98c863e2564902
+	boktai1c_origsolar_keyrestore.ips	b415be7510bc0b81724fb18405f0880a
+	boktai1c_origsolar_keyrestore.bps	9a12ec4748585e6a0ef7496502a0602a

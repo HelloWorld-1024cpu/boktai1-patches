@@ -1,0 +1,31 @@
+Applicable original ROM:
+	Bokura no Taiyou - Taiyou Action RPG (Japan).gba
+
+Original ROM SHA-256:
+	6a0c358516567e10a5d5692ee26cf59a54dab71f9c4aab98d22766c18de2649c
+
+Patch SHA-256:
+	boktai1_trcn.ips	08bdba3f5e725a4d8ebc62ccbf6af2a085c1218b74fe65eff15529114a611fad
+	boktai1_trcn.bps	01d1e89a2d2c6ff1c8d256f0c759724f0f6fdbce0409f6a0e74de4bc3904ce80
+	boktai1_trcn_swapkey.ips	580028b35f66ae31281e4d9b37a1f63fdef757fceffc6dade6a34c5098f3e335
+	boktai1_trcn_swapkey.bps	f33f138e94f9595c993dc2230fbacc8ed253d977c65f037a473417e6b9dbd454
+	boktai1_trcn_solarpatch.ips	4b49f735fef3326f4210a220bc3287dae5a60c51a89d7a84477ac8aea4d70c82
+	boktai1_trcn_solarpatch.bps	e4281c5df33182a43f74c3d13c01fa1d52b18e7dc72f21f379a8d5238a8d942d
+	boktai1_trcn_solarpatch_swapkey.ips	5bc346ea1eb4676d00c19af0824d93dd1dc8cd7a17823cefdf24f9bc1d7c771b
+	boktai1_trcn_solarpatch_swapkey.bps	dd215fb2c8771ffd14f7590b90a31b7ddde35893f2793b128b533e6e7d65a113
+
+----------------------------------------------------------------
+
+Applicable original ROM:
+	Bokura no Taiyou (trCN) [h].gba
+
+Original ROM SHA-256:
+	c7c9df9c2ff9d01a02480fa6cd32ff890a637f43c7e7d6c81d13fc09d158c7dd
+
+Patch SHA-256:
+	boktai1c_keyrestore.ips	72536ea5efb905b3fa04b9831daac696b6b6dbb64dcdfe4f124c1ade02701029
+	boktai1c_keyrestore.bps	01208c9486c66f68625e8f6a31e36d0b98aefe9a1ba12a8c5c5e1fd63e72aa9e
+	boktai1c_origsolar.ips	a908185f06c788c50d06535bab0683fc4875558d5425a7f9921effe88613cc2f
+	boktai1c_origsolar.bps	a58a4cc4c8e9dd396006065481d55716cf958dfc5bb43291be715ee6e7241e51
+	boktai1c_origsolar_keyrestore.ips	a591993ed4df4460ea2811321256aefaeaf032e5c13dcb9c99a96b220cdf5539
+	boktai1c_origsolar_keyrestore.bps	76805e1e7a259803955d3200d25af8958ab4d34a1b82a9c1167ad35427c0b87f

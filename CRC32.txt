@@ -1,0 +1,31 @@
+Applicable original ROM:
+	Bokura no Taiyou - Taiyou Action RPG (Japan).gba
+
+Original ROM CRC32:
+	a09c0807
+
+Patch CRC32:
+	boktai1_trcn.ips	ee7003dc
+	boktai1_trcn.bps	2144df1c
+	boktai1_trcn_swapkey.ips	8388e467
+	boktai1_trcn_swapkey.bps	2144df1c
+	boktai1_trcn_solarpatch.ips	7bfcf972
+	boktai1_trcn_solarpatch.bps	2144df1c
+	boktai1_trcn_solarpatch_swapkey.ips	c26a7ee1
+	boktai1_trcn_solarpatch_swapkey.bps	2144df1c
+
+----------------------------------------------------------------
+
+Applicable original ROM:
+	Bokura no Taiyou (trCN) [h].gba
+
+Original ROM CRC32:
+	674fc7b0
+
+Patch CRC32:
+	boktai1c_keyrestore.ips	a5621bed
+	boktai1c_keyrestore.bps	2144df1c
+	boktai1c_origsolar.ips	025b065d
+	boktai1c_origsolar.bps	2144df1c
+	boktai1c_origsolar_keyrestore.ips	9931d6df
+	boktai1c_origsolar_keyrestore.bps	2144df1c
